@@ -1,0 +1,1 @@
+unique_key,taxi_id,trip_start_timestamp,trip_end_timestamp,trip_seconds,trip_miles,pickup_community_area,dropoff_community_area,fare,tips,tolls,extras,trip_total,payment_type,company,trip_date,trip_hour,trip_duration_min,fare_per_mile,db_error

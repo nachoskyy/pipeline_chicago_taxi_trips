@@ -1,0 +1,8 @@
+2026-05-25 00:37:57,215 - INFO - Inicio de la etapa de validación estructural y semántica.
+2026-05-25 00:37:57,256 - INFO - Dataset limpio cargado correctamente. Filas recibidas: 9225
+2026-05-25 00:37:57,438 - INFO - Registros válidos: 9219
+2026-05-25 00:37:57,438 - INFO - Registros rechazados: 6
+2026-05-25 00:37:57,438 - INFO - Archivo validado generado en: data/validated/chicago_taxi_validated.csv
+2026-05-25 00:37:57,438 - INFO - Archivo de rechazados generado en: data/validated/chicago_taxi_rejected.csv
+2026-05-25 00:37:57,438 - INFO - Reporte generado en: data/reports/validation_report.txt
+2026-05-25 00:37:57,438 - INFO - Fin de la etapa de validación.

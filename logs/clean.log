@@ -1,0 +1,28 @@
+2026-05-25 00:41:46,846 - INFO - Inicio de la etapa de limpieza del dataset Chicago Taxi Trips
+2026-05-25 00:41:46,889 - INFO - Dataset raw cargado correctamente. Filas iniciales: 10000
+2026-05-25 00:41:46,891 - INFO - Filas después de eliminar unique_key nulos: 10000
+2026-05-25 00:41:46,892 - INFO - Filas después de eliminar duplicados: 10000
+2026-05-25 00:41:46,906 - INFO - Filas después de eliminar fechas inválidas: 9999
+2026-05-25 00:41:46,910 - INFO - Filas después de eliminar nulos críticos: 9981
+2026-05-25 00:41:46,913 - INFO - Filas después de eliminar valores negativos o inválidos: 9225
+2026-05-25 00:41:47,156 - INFO - Dataset limpio guardado en: data/processed/chicago_taxi_clean.csv
+2026-05-25 00:41:47,156 - INFO - Filas finales: 9225
+2026-05-25 00:41:47,156 - INFO - Filas eliminadas durante limpieza: 775
+2026-05-25 00:41:47,156 - INFO - Fin de la etapa de limpieza.
+2026-05-25 00:41:47,157 - INFO - Inicio de la etapa de validación estructural y semántica.
+2026-05-25 00:41:47,205 - INFO - Dataset limpio cargado correctamente. Filas recibidas: 9225
+2026-05-25 00:41:47,379 - INFO - Registros válidos: 9219
+2026-05-25 00:41:47,379 - INFO - Registros rechazados: 6
+2026-05-25 00:41:47,379 - INFO - Archivo validado generado en: data/validated/chicago_taxi_validated.csv
+2026-05-25 00:41:47,379 - INFO - Archivo de rechazados generado en: data/validated/chicago_taxi_rejected.csv
+2026-05-25 00:41:47,379 - INFO - Reporte generado en: data/reports/validation_report.txt
+2026-05-25 00:41:47,379 - INFO - Fin de la etapa de validación.
+2026-05-25 00:41:47,380 - INFO - Inicio de la etapa de carga a PostgreSQL.
+2026-05-25 00:41:47,420 - INFO - Dataset validado cargado correctamente. Registros a insertar: 9219
+2026-05-25 00:41:47,440 - INFO - Conexión a PostgreSQL establecida correctamente.
+2026-05-25 00:41:47,442 - INFO - Tabla chicago_taxi_trips creada o verificada correctamente.
+2026-05-25 00:41:48,151 - INFO - Carga completada correctamente. Registros procesados: 9219
+2026-05-25 00:41:48,151 - INFO - Archivo de insertados generado en: data/validated/chicago_taxi_inserted.csv
+2026-05-25 00:41:48,151 - INFO - Archivo de rechazados por BD generado en: data/validated/chicago_taxi_db_rejected.csv
+2026-05-25 00:41:48,151 - INFO - Conexión a PostgreSQL cerrada.
+2026-05-25 00:41:48,152 - INFO - Fin de la etapa de carga.

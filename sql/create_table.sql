@@ -1,0 +1,22 @@
+CREATE TABLE IF NOT EXISTS chicago_taxi_trips (
+    unique_key TEXT PRIMARY KEY,
+    taxi_id TEXT,
+    trip_start_timestamp TIMESTAMP NOT NULL,
+    trip_end_timestamp TIMESTAMP NOT NULL,
+    trip_seconds NUMERIC CHECK (trip_seconds > 0),
+    trip_miles NUMERIC CHECK (trip_miles >= 0),
+    pickup_community_area NUMERIC,
+    dropoff_community_area NUMERIC,
+    fare NUMERIC CHECK (fare >= 0),
+    tips NUMERIC CHECK (tips >= 0),
+    tolls NUMERIC CHECK (tolls >= 0),
+    extras NUMERIC CHECK (extras >= 0),
+    trip_total NUMERIC CHECK (trip_total >= 0),
+    payment_type TEXT,
+    company TEXT,
+    trip_date DATE,
+    trip_hour NUMERIC,
+    trip_duration_min NUMERIC,
+    fare_per_mile NUMERIC,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

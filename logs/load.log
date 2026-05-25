@@ -1,0 +1,9 @@
+2026-05-25 00:39:23,635 - INFO - Inicio de la etapa de carga a PostgreSQL.
+2026-05-25 00:39:23,681 - INFO - Dataset validado cargado correctamente. Registros a insertar: 9219
+2026-05-25 00:39:23,707 - INFO - Conexión a PostgreSQL establecida correctamente.
+2026-05-25 00:39:23,708 - INFO - Tabla chicago_taxi_trips creada o verificada correctamente.
+2026-05-25 00:39:24,398 - INFO - Carga completada correctamente. Registros procesados: 9219
+2026-05-25 00:39:24,398 - INFO - Archivo de insertados generado en: data/validated/chicago_taxi_inserted.csv
+2026-05-25 00:39:24,398 - INFO - Archivo de rechazados por BD generado en: data/validated/chicago_taxi_db_rejected.csv
+2026-05-25 00:39:24,398 - INFO - Conexión a PostgreSQL cerrada.
+2026-05-25 00:39:24,398 - INFO - Fin de la etapa de carga.

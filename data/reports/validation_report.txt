@@ -1,0 +1,21 @@
+Reporte de validación estructural y semántica
+Dataset: Chicago Taxi Trips
+=======================================================
+
+Registros recibidos desde limpieza: 9225
+Registros válidos: 9219
+Registros rechazados: 6
+
+Reglas aplicadas:
+- Verificación de columnas obligatorias.
+- Validación de unique_key no nulo y único.
+- Validación de fechas de inicio y término del viaje.
+- Validación de duración positiva del viaje.
+- Validación de millas no negativas.
+- Validación de montos monetarios no negativos.
+- Validación de coherencia entre trip_total y componentes monetarios.
+- Validación de payment_type contra lista permitida.
+- Validación de áreas comunitarias de Chicago en rango 1 a 77.
+
+Resumen de errores detectados:
+- trip_total no coincide con fare + tips + tolls + extras: 6
